@@ -78,6 +78,8 @@ Or, if you prefer the traditional way:
 
 > **Restrictive Tailscale grants / firewalls:** the web UI uses `tcp:7443`, while WebRTC media uses ephemeral peer-to-peer UDP (`udp:*`). Allow both from viewer to host so ICE does not stall at `checking`.
 
+For optional TCP forwarding and a SOCKS proxy alongside the viewer, see [Port forwarding with OpenSSH](docs/port-forwarding.md). This requires separate SSH access to the host.
+
 <br />
 
 ## How It Compares
